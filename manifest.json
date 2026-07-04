@@ -1,0 +1,11 @@
+{
+    "name": "hello-world",
+    "entry": "hello_world.dll",
+    "type": "rust",
+    "platform": "server",
+    "version": "0.1.0",
+    "description": "levilamina-rs example mod written in pure Rust",
+    "dependencies": [
+        { "name": "levilamina-rust-loader" }
+    ]
+}

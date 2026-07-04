@@ -1,0 +1,25 @@
+on:
+  pull_request:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: Swatinem/rust-cache@v2
+
+      - run: cargo build --release --verbose
+
+      # Matches the cdylib output (crate name with hyphens turned into
+      # underscores). Narrow this if your build ever produces extra DLLs.
+      - uses: actions/upload-artifact@v7
+        with:
+          name: ${{ github.event.repository.name }}-${{ github.sha }}-windows-x64
+          path: |
+            target/release/*.dll
+            manifest.json

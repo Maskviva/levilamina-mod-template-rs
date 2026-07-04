@@ -38,7 +38,7 @@ execution. Read through it, then strip out what you don't need.
    ```
 
    Copy `target/release/<your_crate>.dll` and `manifest.json` into
-   `<server>/mods/<your-mod-name>/` (or see the CI workflow in this template
+   `<server>/plugins/<your-mod-name>/` (or see the CI workflow in this template
    for an automated build+zip on every push/release).
 
 ## API at a glance

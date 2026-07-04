@@ -35,7 +35,7 @@ Minecraft 基岩版专用服务器 mod 的模板，不需要 C++ 工具链。
    ```
 
    把 `target/release/<你的crate名>.dll` 和 `manifest.json` 一起放进
-   `<服务器>/mods/<你的mod名>/`（也可以直接用这个模板自带的 CI，每次 push
+   `<服务器>/plugins/<你的mod名>/`（也可以直接用这个模板自带的 CI，每次 push
    /release 会自动编译打包）。
 
 ## API 速览

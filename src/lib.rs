@@ -72,4 +72,4 @@ impl LeviMod for HelloWorld {
     }
 }
 
-levilamina::register_mod!(HelloWorld);
+register_mod!(HelloWorld);

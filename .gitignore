@@ -2,4 +2,4 @@
 .vscode/
 .history
 .DS_Store
-Cargo.lock
+./Cargo.lock

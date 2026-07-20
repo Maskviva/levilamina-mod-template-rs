@@ -11,13 +11,13 @@ dependencies = [
 
 [[package]]
 name = "levilamina"
-version = "0.1.2"
-source = "git+https://github.com/Maskviva/levilamina-rust-loader#a8cc54a02969141cfbc8611b5598e4d3ca3d48da"
+version = "26.20.0"
+source = "git+https://github.com/Maskviva/levilamina-rust-loader#11606d53e8ac4e1799014b081f4a5c5e9cc1bb7d"
 dependencies = [
  "levilamina-sys",
 ]
 
 [[package]]
 name = "levilamina-sys"
-version = "0.1.2"
-source = "git+https://github.com/Maskviva/levilamina-rust-loader#a8cc54a02969141cfbc8611b5598e4d3ca3d48da"
+version = "26.20.0"
+source = "git+https://github.com/Maskviva/levilamina-rust-loader#11606d53e8ac4e1799014b081f4a5c5e9cc1bb7d"

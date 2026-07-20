@@ -8,4 +8,4 @@ publish = false
 crate-type = ["cdylib"]
 
 [dependencies]
-levilamina = { version = "1.0.0", git = "https://github.com/Maskviva/levilamina-rust-loader" }
+levilamina = { version = "26.20.0", git = "https://github.com/Maskviva/levilamina-rust-loader" }
